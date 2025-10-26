@@ -1,4 +1,4 @@
-# Proxy Service - Frontend Test Task
+Frontend Test Task
 
 A modern, responsive proxy service configuration interface built with Next.js 13+ and TailwindCSS.
 

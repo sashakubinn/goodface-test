@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-family-sans: var(--font-space-grotesk), ui-sans-serif, system-ui,
+    sans-serif;
+
+  --color-brand-50: #eeedfd;
+  --color-brand-100: #cac6f9;
+  --color-brand-200: #b1aaf6;
+  --color-brand-300: #8d84f2;
+  --color-brand-400: #776cef;
+  --color-brand-500: #5547eb;
+  --color-brand-600: #4d41d6;
+  --color-brand-700: #3c32a7;
+  --color-brand-800: #2f2781;
+  --color-brand-900: #241e63;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+}
+
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  height: 24px;
+  width: 24px;
+  border-radius: 4px;
+  background: #ffffff;
+  cursor: pointer;
+  border: 1px solid var(--color-brand-400);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  position: relative;
+  background-image: radial-gradient(circle, #999999 2px, transparent 2px),
+    radial-gradient(circle, #999999 2px, transparent 2px),
+    radial-gradient(circle, #999999 2px, transparent 2px),
+    radial-gradient(circle, #999999 2px, transparent 2px);
+  background-size: 6px 6px, 6px 6px, 6px 6px, 6px 6px;
+  background-position: 4px 4px, 14px 4px, 4px 14px, 14px 14px;
+  background-repeat: no-repeat;
+}
+
+.slider::-moz-range-thumb {
+  height: 24px;
+  width: 24px;
+  border-radius: 4px;
+  background: #ffffff;
+  cursor: pointer;
+  border: 2px solid var(--color-brand-400);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.slider::-webkit-slider-track {
+  height: 8px;
+  border-radius: 4px;
+}
+
+.slider::-moz-range-track {
+  height: 8px;
+  border-radius: 4px;
+  background: #e5e7eb;
+}
